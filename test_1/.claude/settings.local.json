@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import ast, pathlib; [print\\(f'OK: {p}'\\) or ast.parse\\(p.read_text\\(\\)\\) for p in pathlib.Path\\('scripts'\\).rglob\\('*.py'\\)]\")",
+      "Bash(where python3 *)",
+      "Bash(where py *)",
+      "Bash(where klayout *)",
+      "Bash(python3 -c \"import ast, pathlib; [print\\('OK:', p\\) or ast.parse\\(p.read_text\\(\\)\\) for p in pathlib.Path\\('scripts'\\).rglob\\('*.py'\\) if p.name != '__init__.py']\")",
+      "PowerShell(& \"C:\\\\Users\\\\conor\\\\Documents\\\\Code Projects\\\\PE\\\\designs\\\\test_1\\\\.venv\\\\Scripts\\\\python.exe\" \"C:\\\\Users\\\\conor\\\\Documents\\\\Code Projects\\\\PE\\\\designs\\\\test_1\\\\dual_serpentine_diffusion\\\\scripts\\\\generate_layout.py\" 2>&1)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell($sh = New-Object -ComObject WScript.Shell; $sh.CreateShortcut\\(\"C:\\\\Users\\\\conor\\\\AppData\\\\Roaming\\\\Microsoft\\\\Windows\\\\Start Menu\\\\Programs\\\\KLayout\\\\KLayout \\(Editor\\).lnk\"\\).TargetPath)",
+      "PowerShell(& \"C:\\\\Users\\\\conor\\\\AppData\\\\Roaming\\\\KLayout\\\\klayout_app.exe\" -b -r \"C:\\\\Users\\\\conor\\\\Documents\\\\Code Projects\\\\PE\\\\designs\\\\test_1\\\\dual_serpentine_diffusion\\\\scripts\\\\generate_layout.py\" 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\conor\\\\AppData\\\\Roaming\\\\KLayout\\\\klayout_app.exe\" -b -e \"import sys; print\\(sys.executable\\); print\\(sys.path\\)\" 2>&1)",
+      "PowerShell(Start-Process \"C:\\\\Users\\\\conor\\\\AppData\\\\Roaming\\\\KLayout\\\\klayout_app.exe\" -ArgumentList \"\"\"C:\\\\Users\\\\conor\\\\Documents\\\\Code Projects\\\\PE\\\\designs\\\\test_1\\\\dual_serpentine_diffusion\\\\output\\\\design.gds\"\"\")"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\\Users\\conor\\Documents\\Code Projects\\PE\\designs\\test_1\\dual_serpentine_diffusion\\scripts\\generate_layout.py", line 364, in <module>
+    view.load_layout(layout, True)
+TypeError: No overload with matching arguments in LayoutViewBase.load_layout
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\conor\AppData\Local\Temp\run_with_catch.py", line 6, in <module>
+    exec(code, {'__file__': script, '__name__': '__main__'})
+  File "C:\\Users\\conor\\Documents\\Code Projects\\PE\\designs\\test_1\\dual_serpentine_diffusion\\scripts\\generate_layout.py", line 372, in <module>
+    _matplotlib_preview(layout, png_path)
+  File "C:\\Users\\conor\\Documents\\Code Projects\\PE\\designs\\test_1\\dual_serpentine_diffusion\\scripts\\generate_layout.py", line 210, in _matplotlib_preview
+    it = layout.top_cell().shapes(lm[lid]).begin(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Shapes' object has no attribute 'begin'
